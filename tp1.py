@@ -1,1 +1,1 @@
-print("moha.moha")
+print("moha.moha.moha")
